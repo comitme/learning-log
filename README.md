@@ -21,12 +21,13 @@ I keep it public to stay consistent and to show how I work through problems, not
   <img src="assets/card.svg" width="100%" alt="Learning log progress: entries, streak and activity">
 </p>
 
-**Most used tags:** `python`&nbsp;3 `numpy`&nbsp;3 `robotics`&nbsp;2 `pybullet`&nbsp;2 `matplotlib`&nbsp;2 `pandas`&nbsp;1 `machine-learning`&nbsp;1 `neural-networks`&nbsp;1
+**Most used tags:** `python`&nbsp;3 `numpy`&nbsp;3 `robotics`&nbsp;2 `pybullet`&nbsp;2 `matplotlib`&nbsp;2 `sql`&nbsp;2 `cs50`&nbsp;2 `pandas`&nbsp;1
 
 ### Latest entries
 
 | Date | Topic | Tags |
 | :--- | :--- | :--- |
+| [28-11-2026](entries/11-2026/28-11-2026.md) | CS50 SQL Lecture 1: Relating | `sql` `cs50` |
 | [27-11-2026](entries/11-2026/27-11-2026.md) | CS50 SQL and PyBullet in Robotics | `sql` `sqlite` `cs50` `databases` `robotics` `pybullet` `python` `numpy` `matplotlib` |
 | [26-11-2026](entries/11-2026/26-11-2026.md) | Introduction to Neural Networks | `python` `neural-networks` `scikit-learn` `numpy` `matplotlib` |
 | [25-11-2026](entries/11-2026/25-11-2026.md) | Starting point: what I already know | `python` `pandas` `numpy` `machine-learning` `robotics` `pybullet` |
@@ -35,8 +36,9 @@ I keep it public to stay consistent and to show how I work through problems, not
 <summary><b>All entries by month</b></summary>
 
 
-**11-2026** (3 entries)
+**11-2026** (4 entries)
 
+- [28-11-2026](entries/11-2026/28-11-2026.md) CS50 SQL Lecture 1: Relating
 - [27-11-2026](entries/11-2026/27-11-2026.md) CS50 SQL and PyBullet in Robotics
 - [26-11-2026](entries/11-2026/26-11-2026.md) Introduction to Neural Networks
 - [25-11-2026](entries/11-2026/25-11-2026.md) Starting point: what I already know
