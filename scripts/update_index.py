@@ -4,6 +4,7 @@
 Usage: python scripts/update_index.py
 """
 import argparse
+import hashlib
 import re
 import sys
 from collections import Counter
@@ -73,13 +74,13 @@ def tag_badges(tags):
     return " ".join(f"`{t}`&nbsp;{c}" for t, c in tags)
 
 
-def build_block(entries, today):
+def build_block(entries, today, version=""):
     if not entries:
         return "The first entry is coming soon."
 
     lines = [
         '<p align="center">',
-        f'  <img src="{CARD_PATH}" width="100%" alt="Learning log progress: entries, streak and activity">',
+        f'  <img src="{CARD_PATH}?v={version}" width="100%" alt="Learning log progress: entries, streak and activity">',
         "</p>",
         "",
     ]
@@ -124,8 +125,11 @@ def main():
     entries = load_entries()
     current, longest = streaks([e["date"] for e in entries], today)
     CARD.parent.mkdir(exist_ok=True)
-    CARD.write_text(build_card(entries, today, current, longest), encoding="utf-8")
-    block = build_block(entries, today)
+    svg = build_card(entries, today, current, longest)
+    CARD.write_text(svg, encoding="utf-8")
+    # The version changes with the card, so browsers fetch the new image instead of a cached one
+    version = hashlib.sha1(svg.encode("utf-8")).hexdigest()[:8]
+    block = build_block(entries, today, version)
     README.write_text(f"{before}{START}\n{block}\n{END}{after}", encoding="utf-8")
     print("README.md i assets/card.svg odświeżone.")
 
