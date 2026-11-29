@@ -23,6 +23,7 @@ FILE_NAME = re.compile(r"^(\d{2})-(\d{2})-(\d{4})\.md$")
 DATE_FORMAT = "%d-%m-%Y"
 CARD_PATH = "assets/card.svg"
 CARD = ROOT / CARD_PATH
+ASSETS = ROOT / "assets"
 
 
 def field(text, name):
@@ -80,7 +81,7 @@ def build_block(entries, today, version=""):
 
     lines = [
         '<p align="center">',
-        f'  <img src="{CARD_PATH}?v={version}" width="100%" alt="Learning log progress: entries, streak and activity">',
+        f'  <img src="assets/card-{version}.svg" width="100%" alt="Learning log progress: entries, streak and activity">',
         "</p>",
         "",
     ]
@@ -129,6 +130,11 @@ def main():
     CARD.write_text(svg, encoding="utf-8")
     # The version changes with the card, so browsers fetch the new image instead of a cached one
     version = hashlib.sha1(svg.encode("utf-8")).hexdigest()[:8]
+    # README points to a file whose name changes with its content, so no cache can serve an old card.
+    # card.svg keeps a fixed name for links from outside, such as the profile README.
+    for old in ASSETS.glob("card-*.svg"):
+        old.unlink()
+    (ASSETS / f"card-{version}.svg").write_text(svg, encoding="utf-8")
     block = build_block(entries, today, version)
     README.write_text(f"{before}{START}\n{block}\n{END}{after}", encoding="utf-8")
     print("README.md i assets/card.svg odświeżone.")

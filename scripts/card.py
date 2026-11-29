@@ -80,20 +80,22 @@ def build_card(entries, today, current, longest):
             previous_month = month
 
     y += 6
-    for row, name in ((0, "Mon"), (2, "Wed"), (4, "Fri")):
+    # Monday sits in the bottom row, so each week fills from the bottom up
+    for row, name in ((6, "Mon"), (4, "Wed"), (2, "Fri")):
         parts.append(f'<text class="sml" x="{PAD}" y="{y + row * STEP + 11}">{name}</text>')
     for w in range(WEEKS):
         for d in range(7):
             day = start + timedelta(weeks=w, days=d)
+            row = 6 - d
             if day > today:
                 cls = "fut"
             else:
                 cls = "c1" if day in days else "c0"
             extra = ' class="today"' if day == today else ""
             parts.append(
-                f'<rect class="{cls}" x="{grid_x + w * STEP}" y="{y + d * STEP}" '
+                f'<rect class="{cls}" x="{grid_x + w * STEP}" y="{y + row * STEP}" '
                 f'width="{CELL}" height="{CELL}" rx="2"/>'
-                + (f'<rect{extra} x="{grid_x + w * STEP + 0.5}" y="{y + d * STEP + 0.5}" '
+                + (f'<rect{extra} x="{grid_x + w * STEP + 0.5}" y="{y + row * STEP + 0.5}" '
                    f'width="{CELL - 1}" height="{CELL - 1}" rx="2" fill="none"/>' if extra else "")
             )
 
