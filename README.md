@@ -3,6 +3,7 @@
 ![Last commit](https://img.shields.io/github/last-commit/comitme/learning-log?label=last%20entry)
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-notebooks-F37626?logo=jupyter&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-SQLite-003B57?logo=sqlite&logoColor=white)
 
 A daily record of what I'm learning in Python, data analysis and AI. Each entry is short: what I learned, what surprised me, where I got stuck and what comes next. Code and Jupyter notebooks sit next to the notes.
 
