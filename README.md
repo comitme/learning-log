@@ -24,15 +24,16 @@ I keep it public to stay consistent and to show how I work through problems, not
 
 <!-- INDEX:START -->
 <p align="center">
-  <img src="assets/card-b568479a.svg" width="100%" alt="Learning log progress: entries, streak and activity">
+  <img src="assets/card-aa63bf40.svg" width="100%" alt="Learning log progress: entries, streak and activity">
 </p>
 
-**Most used tags:** `python`&nbsp;3 `numpy`&nbsp;3 `sql`&nbsp;3 `sqlite`&nbsp;3 `cs50`&nbsp;3 `databases`&nbsp;3 `robotics`&nbsp;2 `pybullet`&nbsp;2
+**Most used tags:** `python`&nbsp;4 `numpy`&nbsp;4 `sql`&nbsp;3 `sqlite`&nbsp;3 `cs50`&nbsp;3 `databases`&nbsp;3 `machine-learning`&nbsp;2 `robotics`&nbsp;2
 
 ### Latest entries
 
 | Date | Topic | Tags |
 | :--- | :--- | :--- |
+| [30-11-2026](entries/11-2026/30-11-2026.md) | Refreshing Machine Learning | `python` `machine-learning` `numpy` `scikit-learn*` |
 | [29-11-2026](entries/11-2026/29-11-2026.md) | CS50 SQL Problem Set 1: DONE | `sql` `sqlite` `cs50` `databases` |
 | [28-11-2026](entries/11-2026/28-11-2026.md) | CS50 SQL Lecture 1: Relating | `sql` `cs50` `sqlite` `databases` |
 | [27-11-2026](entries/11-2026/27-11-2026.md) | CS50 SQL and PyBullet in Robotics | `sql` `sqlite` `cs50` `databases` `robotics` `pybullet` `python` `numpy` `matplotlib` |
@@ -43,8 +44,9 @@ I keep it public to stay consistent and to show how I work through problems, not
 <summary><b>All entries by month</b></summary>
 
 
-**11-2026** (5 entries)
+**11-2026** (6 entries)
 
+- [30-11-2026](entries/11-2026/30-11-2026.md) Refreshing Machine Learning
 - [29-11-2026](entries/11-2026/29-11-2026.md) CS50 SQL Problem Set 1: DONE
 - [28-11-2026](entries/11-2026/28-11-2026.md) CS50 SQL Lecture 1: Relating
 - [27-11-2026](entries/11-2026/27-11-2026.md) CS50 SQL and PyBullet in Robotics
