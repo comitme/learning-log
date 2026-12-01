@@ -24,12 +24,12 @@
   </style>
   <rect class="bg" x="0.5" y="0.5" width="569" height="414" rx="8"/>
   <text class="title" x="24" y="42">Learning log</text>
-  <text class="lbl" x="546" y="42" text-anchor="end">last entry 30-11-2026</text>
-  <text class="num" x="24" y="86">6</text>
+  <text class="lbl" x="546" y="42" text-anchor="end">last entry 01-12-2026</text>
+  <text class="num" x="24" y="86">7</text>
   <text class="lbl" x="24" y="104">entries</text>
-  <text class="num" x="198" y="86">6</text>
+  <text class="num" x="198" y="86">7</text>
   <text class="lbl" x="198" y="104">day streak</text>
-  <text class="num" x="372" y="86">6</text>
+  <text class="num" x="372" y="86">7</text>
   <text class="lbl" x="372" y="104">longest streak</text>
   <text class="sml" x="56" y="128">Nov</text>
   <text class="sml" x="94" y="128">Dec</text>
@@ -49,7 +49,7 @@
   <rect class="c1" x="56" y="153" width="15" height="15" rx="2"/>
   <rect class="c1" x="56" y="134" width="15" height="15" rx="2"/>
   <rect class="c1" x="75" y="248" width="15" height="15" rx="2"/>
-  <rect class="c0" x="75" y="229" width="15" height="15" rx="2"/><rect class="today" x="75.5" y="229.5" width="14" height="14" rx="2" fill="none"/>
+  <rect class="c1" x="75" y="229" width="15" height="15" rx="2"/><rect class="today" x="75.5" y="229.5" width="14" height="14" rx="2" fill="none"/>
   <rect class="fut" x="75" y="210" width="15" height="15" rx="2"/>
   <rect class="fut" x="75" y="191" width="15" height="15" rx="2"/>
   <rect class="fut" x="75" y="172" width="15" height="15" rx="2"/>
@@ -229,10 +229,10 @@
   <text class="sml" x="526" y="286">entry</text>
   <line class="line" x1="24" x2="546" y1="303" y2="303"/>
   <text class="lbl" x="24" y="325">Latest entries</text>
-  <text class="sml" x="24" y="347">30-11-2026</text>
-  <text class="txt" x="94" y="347">Refreshing Machine Learning</text>
-  <text class="sml" x="24" y="369">29-11-2026</text>
-  <text class="txt" x="94" y="369">CS50 SQL Problem Set 1: DONE</text>
-  <text class="sml" x="24" y="391">28-11-2026</text>
-  <text class="txt" x="94" y="391">CS50 SQL Lecture 1: Relating</text>
+  <text class="sml" x="24" y="347">01-12-2026</text>
+  <text class="txt" x="94" y="347">CS50 SQL Lecture 2: Designing Databases</text>
+  <text class="sml" x="24" y="369">30-11-2026</text>
+  <text class="txt" x="94" y="369">Refreshing Machine Learning</text>
+  <text class="sml" x="24" y="391">29-11-2026</text>
+  <text class="txt" x="94" y="391">CS50 SQL Problem Set 1: DONE</text>
 </svg>

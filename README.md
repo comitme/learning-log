@@ -24,15 +24,16 @@ I keep it public to stay consistent and to show how I work through problems, not
 
 <!-- INDEX:START -->
 <p align="center">
-  <img src="assets/card-79695453.svg" width="100%" alt="Learning log progress: entries, streak and activity">
+  <img src="assets/card-6ba7e99f.svg" width="100%" alt="Learning log progress: entries, streak and activity">
 </p>
 
-**Most used tags:** `python`&nbsp;4 `numpy`&nbsp;4 `sql`&nbsp;3 `sqlite`&nbsp;3 `cs50`&nbsp;3 `databases`&nbsp;3 `machine-learning`&nbsp;2 `robotics`&nbsp;2
+**Most used tags:** `python`&nbsp;4 `numpy`&nbsp;4 `sql`&nbsp;4 `sqlite`&nbsp;4 `cs50`&nbsp;4 `databases`&nbsp;4 `machine-learning`&nbsp;2 `robotics`&nbsp;2
 
 ### Latest entries
 
 | Date | Topic | Tags |
 | :--- | :--- | :--- |
+| [01-12-2026](entries/12-2026/01-12-2026.md) | CS50 SQL Lecture 2: Designing Databases | `sql` `sqlite` `cs50` `databases` |
 | [30-11-2026](entries/11-2026/30-11-2026.md) | Refreshing Machine Learning | `python` `machine-learning` `numpy` `scikit-learn*` |
 | [29-11-2026](entries/11-2026/29-11-2026.md) | CS50 SQL Problem Set 1: DONE | `sql` `sqlite` `cs50` `databases` |
 | [28-11-2026](entries/11-2026/28-11-2026.md) | CS50 SQL Lecture 1: Relating | `sql` `cs50` `sqlite` `databases` |
@@ -43,6 +44,10 @@ I keep it public to stay consistent and to show how I work through problems, not
 <details>
 <summary><b>All entries by month</b></summary>
 
+
+**12-2026** (1 entry)
+
+- [01-12-2026](entries/12-2026/01-12-2026.md) CS50 SQL Lecture 2: Designing Databases
 
 **11-2026** (6 entries)
 
