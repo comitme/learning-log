@@ -8,6 +8,8 @@
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-plots-11557C)
 ![scikit--learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?logo=scikitlearn&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-dataframes-150458?logo=pandas&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-deep%20learning-FF6F00?logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-neural%20networks-D00000?logo=keras&logoColor=white)
 
 A daily record of what I'm learning in Python, data analysis and AI. Each entry is short: what I learned, what surprised me, where I got stuck and what comes next. Code and Jupyter notebooks sit next to the notes.
 
