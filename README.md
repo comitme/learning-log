@@ -26,15 +26,16 @@ I keep it public to stay consistent and to show how I work through problems, not
 
 <!-- INDEX:START -->
 <p align="center">
-  <img src="assets/card-0b99e392.svg" width="100%" alt="Learning log progress: entries, streak and activity">
+  <img src="assets/card-a5361776.svg" width="100%" alt="Learning log progress: entries, streak and activity">
 </p>
 
-**Most used tags:** `python`&nbsp;5 `numpy`&nbsp;5 `sql`&nbsp;4 `sqlite`&nbsp;4 `cs50`&nbsp;4 `databases`&nbsp;4 `machine-learning`&nbsp;3 `robotics`&nbsp;2
+**Most used tags:** `python`&nbsp;5 `numpy`&nbsp;5 `sql`&nbsp;5 `sqlite`&nbsp;5 `cs50`&nbsp;5 `databases`&nbsp;5 `machine-learning`&nbsp;3 `robotics`&nbsp;2
 
 ### Latest entries
 
 | Date | Topic | Tags |
 | :--- | :--- | :--- |
+| [03-12-2026](entries/12-2026/03-12-2026.md) | CS50 SQL Lecture 3: Writing Data | `sql` `sqlite` `cs50` `databases` |
 | [02-12-2026](entries/12-2026/02-12-2026.md) | Project 2, Part 1: Dense Network vs Fashion-MNIST | `machine-learning` `python` `tensorflow` `keras` `numpy` `cnn` `data-processing` `fashion-mnist` `early-stopping` |
 | [01-12-2026](entries/12-2026/01-12-2026.md) | CS50 SQL Lecture 2: Designing Databases | `sql` `sqlite` `cs50` `databases` |
 | [30-11-2026](entries/11-2026/30-11-2026.md) | Refreshing Machine Learning | `python` `machine-learning` `numpy` `scikit-learn*` |
@@ -48,8 +49,9 @@ I keep it public to stay consistent and to show how I work through problems, not
 <summary><b>All entries by month</b></summary>
 
 
-**12-2026** (2 entries)
+**12-2026** (3 entries)
 
+- [03-12-2026](entries/12-2026/03-12-2026.md) CS50 SQL Lecture 3: Writing Data
 - [02-12-2026](entries/12-2026/02-12-2026.md) Project 2, Part 1: Dense Network vs Fashion-MNIST
 - [01-12-2026](entries/12-2026/01-12-2026.md) CS50 SQL Lecture 2: Designing Databases
 
