@@ -26,7 +26,7 @@ I keep it public to stay consistent and to show how I work through problems, not
 
 <!-- INDEX:START -->
 <p align="center">
-  <img src="assets/card-3d76452d.svg" width="100%" alt="Learning log progress: entries, streak and activity">
+  <img src="assets/card-0b99e392.svg" width="100%" alt="Learning log progress: entries, streak and activity">
 </p>
 
 **Most used tags:** `python`&nbsp;5 `numpy`&nbsp;5 `sql`&nbsp;4 `sqlite`&nbsp;4 `cs50`&nbsp;4 `databases`&nbsp;4 `machine-learning`&nbsp;3 `robotics`&nbsp;2
