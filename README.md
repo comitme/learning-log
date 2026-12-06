@@ -26,15 +26,16 @@ I keep it public to stay consistent and to show how I work through problems, not
 
 <!-- INDEX:START -->
 <p align="center">
-  <img src="assets/card-b4c8548e.svg" width="100%" alt="Learning log progress: entries, streak and activity">
+  <img src="assets/card-796d4c7d.svg" width="100%" alt="Learning log progress: entries, streak and activity">
 </p>
 
-**Most used tags:** `sql`&nbsp;7 `sqlite`&nbsp;7 `cs50`&nbsp;7 `databases`&nbsp;7 `python`&nbsp;6 `numpy`&nbsp;5 `machine-learning`&nbsp;3 `robotics`&nbsp;3
+**Most used tags:** `sql`&nbsp;8 `sqlite`&nbsp;8 `cs50`&nbsp;8 `databases`&nbsp;8 `python`&nbsp;6 `numpy`&nbsp;5 `machine-learning`&nbsp;3 `robotics`&nbsp;3
 
 ### Latest entries
 
 | Date | Topic | Tags |
 | :--- | :--- | :--- |
+| [06-12-2026](entries/12-2026/06-12-2026.md) | CS50 SQL Lecture 5: Optimizing | `sql` `sqlite` `databases` `cs50` |
 | [05-12-2026](entries/12-2026/05-12-2026.md) | CS50 SQL Lecture 4: Writing | `cs50` `sql` `sqlite` `databases` |
 | [04-12-2026](entries/12-2026/04-12-2026.md) | CS50 Problem Set Done &amp; Robotics | `sql` `sqlite` `cs50` `databases` `robotics` `python` `matplotlib` `pybullet` |
 | [03-12-2026](entries/12-2026/03-12-2026.md) | CS50 SQL Lecture 3: Writing Data | `sql` `sqlite` `cs50` `databases` |
@@ -44,14 +45,14 @@ I keep it public to stay consistent and to show how I work through problems, not
 | [29-11-2026](entries/11-2026/29-11-2026.md) | CS50 SQL Problem Set 1: DONE | `sql` `sqlite` `cs50` `databases` |
 | [28-11-2026](entries/11-2026/28-11-2026.md) | CS50 SQL Lecture 1: Relating | `sql` `cs50` `sqlite` `databases` |
 | [27-11-2026](entries/11-2026/27-11-2026.md) | CS50 SQL and PyBullet in Robotics | `sql` `sqlite` `cs50` `databases` `robotics` `pybullet` `python` `numpy` `matplotlib` |
-| [26-11-2026](entries/11-2026/26-11-2026.md) | Introduction to Neural Networks | `python` `neural-networks` `scikit-learn` `numpy` `matplotlib` |
 
 <details>
 <summary><b>All entries by month</b></summary>
 
 
-**12-2026** (5 entries)
+**12-2026** (6 entries)
 
+- [06-12-2026](entries/12-2026/06-12-2026.md) CS50 SQL Lecture 5: Optimizing
 - [05-12-2026](entries/12-2026/05-12-2026.md) CS50 SQL Lecture 4: Writing
 - [04-12-2026](entries/12-2026/04-12-2026.md) CS50 Problem Set Done &amp; Robotics
 - [03-12-2026](entries/12-2026/03-12-2026.md) CS50 SQL Lecture 3: Writing Data
