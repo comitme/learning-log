@@ -28,7 +28,7 @@ I keep it public to stay consistent and to show how I work through problems, not
 
 <!-- INDEX:START -->
 <p align="center">
-  <img src="assets/card-669086e9.svg" width="100%" alt="Learning log progress: entries, streak and activity">
+  <img src="assets/card-b279c723.svg" width="100%" alt="Learning log progress: entries, streak and activity">
 </p>
 
 **Most used tags:** `sql`&nbsp;12 `cs50`&nbsp;12 `databases`&nbsp;11 `sqlite`&nbsp;10 `python`&nbsp;6 `numpy`&nbsp;5 `machine-learning`&nbsp;3 `robotics`&nbsp;3
@@ -37,6 +37,7 @@ I keep it public to stay consistent and to show how I work through problems, not
 
 | Date | Topic | Tags |
 | :--- | :--- | :--- |
+| [11-12-2026](entries/12-2026/11-12-2026.md) | Network+ 1.1: the OSI model | `networking` `osi-model` `network-plus` |
 | [10-12-2026](entries/12-2026/10-12-2026.md) | CS50 SQL Lecture 6: Part 2 | `sql` `mysql` `postgresql` `docker` `cs50` |
 | [09-12-2026](entries/12-2026/09-12-2026.md) | CS50 SQL Lecture 6: Scaling, up to 'Stored Procedures' + local MySQL setup in docker | `cs50` `sql` `mysql` `databases` `docker` `linux` |
 | [08-12-2026](entries/12-2026/08-12-2026.md) | CS50 SQL Lecture 5: your.harvard | `cs50` `sql` `sqlite` `databases` |
@@ -46,14 +47,14 @@ I keep it public to stay consistent and to show how I work through problems, not
 | [04-12-2026](entries/12-2026/04-12-2026.md) | CS50 Problem Set Done &amp; Robotics | `sql` `sqlite` `cs50` `databases` `robotics` `python` `matplotlib` `pybullet` |
 | [03-12-2026](entries/12-2026/03-12-2026.md) | CS50 SQL Lecture 3: Writing Data | `sql` `sqlite` `cs50` `databases` |
 | [02-12-2026](entries/12-2026/02-12-2026.md) | Project 2, Part 1: Dense Network vs Fashion-MNIST | `machine-learning` `python` `tensorflow` `keras` `numpy` `cnn` `data-processing` `fashion-mnist` `early-stopping` |
-| [01-12-2026](entries/12-2026/01-12-2026.md) | CS50 SQL Lecture 2: Designing Databases | `sql` `sqlite` `cs50` `databases` |
 
 <details>
 <summary><b>All entries by month</b></summary>
 
 
-**12-2026** (10 entries)
+**12-2026** (11 entries)
 
+- [11-12-2026](entries/12-2026/11-12-2026.md) Network+ 1.1: the OSI model
 - [10-12-2026](entries/12-2026/10-12-2026.md) CS50 SQL Lecture 6: Part 2
 - [09-12-2026](entries/12-2026/09-12-2026.md) CS50 SQL Lecture 6: Scaling, up to 'Stored Procedures' + local MySQL setup in docker
 - [08-12-2026](entries/12-2026/08-12-2026.md) CS50 SQL Lecture 5: your.harvard
