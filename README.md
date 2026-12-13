@@ -38,8 +38,8 @@ I keep it public to stay consistent and to show how I work through problems, not
 
 | Date | Topic | Tags |
 | :--- | :--- | :--- |
-| [13-12-2026](entries/12-2026/13-12-2026.md) | Robot Programming: ROS2 Debugging | `ros2` `topics` `services` `debugging` `parameters` `rqt-graph` `rqt-plot` `turtlesim` |
-| [12-12-2026](entries/12-2026/12-12-2026.md) | Robot Programming: ROS2 | `ros2` `robot programming` `distrobox` `python` `bash` |
+| [13-12-2026](entries/12-2026/13-12-2026.md) | Robot Programming: ROS2 Debugging | `ros2` `topics` `services` `debugging` `parameters` `rqt-graph` `rqt-plot` `turtlesim` `distrobox` `bash` `robot-programming` |
+| [12-12-2026](entries/12-2026/12-12-2026.md) | Robot Programming: ROS2 | `ros2` `robot-programming` `distrobox` `python` `bash` |
 | [11-12-2026](entries/12-2026/11-12-2026.md) | Network+ 1.1: the OSI model | `networking` `osi-model` `network-plus` |
 | [10-12-2026](entries/12-2026/10-12-2026.md) | CS50 SQL Lecture 6: Part 2 | `sql` `mysql` `postgresql` `docker` `cs50` |
 | [09-12-2026](entries/12-2026/09-12-2026.md) | CS50 SQL Lecture 6: Scaling, up to 'Stored Procedures' + local MySQL setup in docker | `cs50` `sql` `mysql` `databases` `docker` `linux` |
