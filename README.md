@@ -29,7 +29,7 @@ I keep it public to stay consistent and to show how I work through problems, not
 
 <!-- INDEX:START -->
 <p align="center">
-  <img src="assets/card-3974b525.svg" width="100%" alt="Learning log progress: entries, streak and activity">
+  <img src="assets/card-8b5d2301.svg" width="100%" alt="Learning log progress: entries, streak and activity">
 </p>
 
 **Most used tags:** `sql`&nbsp;12 `cs50`&nbsp;12 `databases`&nbsp;11 `sqlite`&nbsp;10 `python`&nbsp;7 `numpy`&nbsp;5 `machine-learning`&nbsp;3 `robotics`&nbsp;3
@@ -38,6 +38,7 @@ I keep it public to stay consistent and to show how I work through problems, not
 
 | Date | Topic | Tags |
 | :--- | :--- | :--- |
+| [14-12-2026](entries/12-2026/14-12-2026.md) | Robot Programming: ROS2 Gazebo and RViz | `robot-programming` `ros2` `turtlebot3` `gazebo` `rviz` `simulation` `sensors` |
 | [13-12-2026](entries/12-2026/13-12-2026.md) | Robot Programming: ROS2 Debugging | `ros2` `topics` `services` `debugging` `parameters` `rqt-graph` `rqt-plot` `turtlesim` `distrobox` `bash` `robot-programming` |
 | [12-12-2026](entries/12-2026/12-12-2026.md) | Robot Programming: ROS2 | `ros2` `robot-programming` `distrobox` `python` `bash` |
 | [11-12-2026](entries/12-2026/11-12-2026.md) | Network+ 1.1: the OSI model | `networking` `osi-model` `network-plus` |
@@ -47,14 +48,14 @@ I keep it public to stay consistent and to show how I work through problems, not
 | [07-12-2026](entries/12-2026/07-12-2026.md) | CS50 SQL Lecture 5: In a Snap | `sql` `sqlite` `cs50` `databases` |
 | [06-12-2026](entries/12-2026/06-12-2026.md) | CS50 SQL Lecture 5: Optimizing | `sql` `sqlite` `databases` `cs50` |
 | [05-12-2026](entries/12-2026/05-12-2026.md) | CS50 SQL Lecture 4: Writing | `cs50` `sql` `sqlite` `databases` |
-| [04-12-2026](entries/12-2026/04-12-2026.md) | CS50 Problem Set Done &amp; Robotics | `sql` `sqlite` `cs50` `databases` `robotics` `python` `matplotlib` `pybullet` |
 
 <details>
 <summary><b>All entries by month</b></summary>
 
 
-**12-2026** (13 entries)
+**12-2026** (14 entries)
 
+- [14-12-2026](entries/12-2026/14-12-2026.md) Robot Programming: ROS2 Gazebo and RViz
 - [13-12-2026](entries/12-2026/13-12-2026.md) Robot Programming: ROS2 Debugging
 - [12-12-2026](entries/12-2026/12-12-2026.md) Robot Programming: ROS2
 - [11-12-2026](entries/12-2026/11-12-2026.md) Network+ 1.1: the OSI model
