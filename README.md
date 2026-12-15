@@ -29,15 +29,16 @@ I keep it public to stay consistent and to show how I work through problems, not
 
 <!-- INDEX:START -->
 <p align="center">
-  <img src="assets/card-8b5d2301.svg" width="100%" alt="Learning log progress: entries, streak and activity">
+  <img src="assets/card-404779fd.svg" width="100%" alt="Learning log progress: entries, streak and activity">
 </p>
 
-**Most used tags:** `sql`&nbsp;12 `cs50`&nbsp;12 `databases`&nbsp;11 `sqlite`&nbsp;10 `python`&nbsp;7 `numpy`&nbsp;5 `machine-learning`&nbsp;3 `robotics`&nbsp;3
+**Most used tags:** `sql`&nbsp;12 `cs50`&nbsp;12 `databases`&nbsp;11 `sqlite`&nbsp;10 `python`&nbsp;8 `numpy`&nbsp;5 `ros2`&nbsp;4 `machine-learning`&nbsp;3
 
 ### Latest entries
 
 | Date | Topic | Tags |
 | :--- | :--- | :--- |
+| [15-12-2026](entries/12-2026/15-12-2026.md) | Robot Programming: ROS2 Robot Motion Control | `ros2` `turtlebot3` `gazebo` `python` `reactive-control` |
 | [14-12-2026](entries/12-2026/14-12-2026.md) | Robot Programming: ROS2 Gazebo and RViz | `robot-programming` `ros2` `turtlebot3` `gazebo` `rviz` `simulation` `sensors` |
 | [13-12-2026](entries/12-2026/13-12-2026.md) | Robot Programming: ROS2 Debugging | `ros2` `topics` `services` `debugging` `parameters` `rqt-graph` `rqt-plot` `turtlesim` `distrobox` `bash` `robot-programming` |
 | [12-12-2026](entries/12-2026/12-12-2026.md) | Robot Programming: ROS2 | `ros2` `robot-programming` `distrobox` `python` `bash` |
@@ -47,14 +48,14 @@ I keep it public to stay consistent and to show how I work through problems, not
 | [08-12-2026](entries/12-2026/08-12-2026.md) | CS50 SQL Lecture 5: your.harvard | `cs50` `sql` `sqlite` `databases` |
 | [07-12-2026](entries/12-2026/07-12-2026.md) | CS50 SQL Lecture 5: In a Snap | `sql` `sqlite` `cs50` `databases` |
 | [06-12-2026](entries/12-2026/06-12-2026.md) | CS50 SQL Lecture 5: Optimizing | `sql` `sqlite` `databases` `cs50` |
-| [05-12-2026](entries/12-2026/05-12-2026.md) | CS50 SQL Lecture 4: Writing | `cs50` `sql` `sqlite` `databases` |
 
 <details>
 <summary><b>All entries by month</b></summary>
 
 
-**12-2026** (14 entries)
+**12-2026** (15 entries)
 
+- [15-12-2026](entries/12-2026/15-12-2026.md) Robot Programming: ROS2 Robot Motion Control
 - [14-12-2026](entries/12-2026/14-12-2026.md) Robot Programming: ROS2 Gazebo and RViz
 - [13-12-2026](entries/12-2026/13-12-2026.md) Robot Programming: ROS2 Debugging
 - [12-12-2026](entries/12-2026/12-12-2026.md) Robot Programming: ROS2
