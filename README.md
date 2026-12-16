@@ -29,15 +29,16 @@ I keep it public to stay consistent and to show how I work through problems, not
 
 <!-- INDEX:START -->
 <p align="center">
-  <img src="assets/card-b9c17ff7.svg" width="100%" alt="Learning log progress: entries, streak and activity">
+  <img src="assets/card-8ab0c5d5.svg" width="100%" alt="Learning log progress: entries, streak and activity">
 </p>
 
-**Most used tags:** `sql`&nbsp;12 `cs50`&nbsp;12 `databases`&nbsp;11 `sqlite`&nbsp;10 `python`&nbsp;8 `numpy`&nbsp;5 `ros2`&nbsp;4 `robot-programming`&nbsp;4
+**Most used tags:** `sql`&nbsp;13 `cs50`&nbsp;12 `databases`&nbsp;11 `sqlite`&nbsp;10 `python`&nbsp;8 `numpy`&nbsp;5 `ros2`&nbsp;4 `robot-programming`&nbsp;4
 
 ### Latest entries
 
 | Date | Topic | Tags |
 | :--- | :--- | :--- |
+| [16-12-2026](entries/12-2026/16-12-2026.md) | PostgreSQL Basics: Syntax | `sql` `postgresql` `pgexercises` |
 | [15-12-2026](entries/12-2026/15-12-2026.md) | Robot Programming: ROS2 Robot Motion Control | `ros2` `turtlebot3` `gazebo` `python` `reactive-control` `robot-programming` `simulation` |
 | [14-12-2026](entries/12-2026/14-12-2026.md) | Robot Programming: ROS2 Gazebo and RViz | `robot-programming` `ros2` `turtlebot3` `gazebo` `rviz` `simulation` `sensors` |
 | [13-12-2026](entries/12-2026/13-12-2026.md) | Robot Programming: ROS2 Debugging | `ros2` `topics` `services` `debugging` `parameters` `rqt-graph` `rqt-plot` `turtlesim` `distrobox` `bash` `robot-programming` |
@@ -47,14 +48,14 @@ I keep it public to stay consistent and to show how I work through problems, not
 | [09-12-2026](entries/12-2026/09-12-2026.md) | CS50 SQL Lecture 6: Scaling, up to 'Stored Procedures' + local MySQL setup in docker | `cs50` `sql` `mysql` `databases` `docker` `linux` |
 | [08-12-2026](entries/12-2026/08-12-2026.md) | CS50 SQL Lecture 5: your.harvard | `cs50` `sql` `sqlite` `databases` |
 | [07-12-2026](entries/12-2026/07-12-2026.md) | CS50 SQL Lecture 5: In a Snap | `sql` `sqlite` `cs50` `databases` |
-| [06-12-2026](entries/12-2026/06-12-2026.md) | CS50 SQL Lecture 5: Optimizing | `sql` `sqlite` `databases` `cs50` |
 
 <details>
 <summary><b>All entries by month</b></summary>
 
 
-**12-2026** (15 entries)
+**12-2026** (16 entries)
 
+- [16-12-2026](entries/12-2026/16-12-2026.md) PostgreSQL Basics: Syntax
 - [15-12-2026](entries/12-2026/15-12-2026.md) Robot Programming: ROS2 Robot Motion Control
 - [14-12-2026](entries/12-2026/14-12-2026.md) Robot Programming: ROS2 Gazebo and RViz
 - [13-12-2026](entries/12-2026/13-12-2026.md) Robot Programming: ROS2 Debugging
