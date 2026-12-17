@@ -29,15 +29,16 @@ I keep it public to stay consistent and to show how I work through problems, not
 
 <!-- INDEX:START -->
 <p align="center">
-  <img src="assets/card-5efc177b.svg" width="100%" alt="Learning log progress: entries, streak and activity">
+  <img src="assets/card-a6534d78.svg" width="100%" alt="Learning log progress: entries, streak and activity">
 </p>
 
-**Most used tags:** `sql`&nbsp;13 `cs50`&nbsp;12 `databases`&nbsp;11 `sqlite`&nbsp;10 `python`&nbsp;8 `numpy`&nbsp;5 `ros2`&nbsp;4 `robot-programming`&nbsp;4
+**Most used tags:** `sql`&nbsp;13 `cs50`&nbsp;12 `databases`&nbsp;11 `sqlite`&nbsp;10 `python`&nbsp;8 `numpy`&nbsp;5 `ros2`&nbsp;5 `robot-programming`&nbsp;5
 
 ### Latest entries
 
 | Date | Topic | Tags |
 | :--- | :--- | :--- |
+| [17-12-2026](entries/12-2026/17-12-2026.md) | Robot Programming: ROS2 Navigation2 | `ros2` `nav2` `robot-programming` `turtlebot3` `rviz` `gazebo` `linux` `distrobox` |
 | [16-12-2026](entries/12-2026/16-12-2026.md) | PostgreSQL Basics: Syntax | `sql` `postgresql` `pgexercises` |
 | [15-12-2026](entries/12-2026/15-12-2026.md) | Robot Programming: ROS2 Robot Motion Control | `ros2` `turtlebot3` `gazebo` `python` `reactive-control` `robot-programming` `simulation` |
 | [14-12-2026](entries/12-2026/14-12-2026.md) | Robot Programming: ROS2 Gazebo and RViz | `robot-programming` `ros2` `turtlebot3` `gazebo` `rviz` `simulation` `sensors` |
@@ -47,14 +48,14 @@ I keep it public to stay consistent and to show how I work through problems, not
 | [10-12-2026](entries/12-2026/10-12-2026.md) | CS50 SQL Lecture 6: Part 2 | `sql` `mysql` `postgresql` `docker` `cs50` |
 | [09-12-2026](entries/12-2026/09-12-2026.md) | CS50 SQL Lecture 6: Scaling, up to 'Stored Procedures' + local MySQL setup in docker | `cs50` `sql` `mysql` `databases` `docker` `linux` |
 | [08-12-2026](entries/12-2026/08-12-2026.md) | CS50 SQL Lecture 5: your.harvard | `cs50` `sql` `sqlite` `databases` |
-| [07-12-2026](entries/12-2026/07-12-2026.md) | CS50 SQL Lecture 5: In a Snap | `sql` `sqlite` `cs50` `databases` |
 
 <details>
 <summary><b>All entries by month</b></summary>
 
 
-**12-2026** (16 entries)
+**12-2026** (17 entries)
 
+- [17-12-2026](entries/12-2026/17-12-2026.md) Robot Programming: ROS2 Navigation2
 - [16-12-2026](entries/12-2026/16-12-2026.md) PostgreSQL Basics: Syntax
 - [15-12-2026](entries/12-2026/15-12-2026.md) Robot Programming: ROS2 Robot Motion Control
 - [14-12-2026](entries/12-2026/14-12-2026.md) Robot Programming: ROS2 Gazebo and RViz
