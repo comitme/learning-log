@@ -29,7 +29,7 @@ I keep it public to stay consistent and to show how I work through problems, not
 
 <!-- INDEX:START -->
 <p align="center">
-  <img src="assets/card-ad4b570c.svg" width="100%" alt="Learning log progress: entries, streak and activity">
+  <img src="assets/card-69d31dbe.svg" width="100%" alt="Learning log progress: entries, streak and activity">
 </p>
 
 **Most used tags:** `sql`&nbsp;13 `cs50`&nbsp;12 `databases`&nbsp;11 `sqlite`&nbsp;10 `python`&nbsp;8 `ros2`&nbsp;6 `robot-programming`&nbsp;6 `numpy`&nbsp;5
@@ -38,6 +38,7 @@ I keep it public to stay consistent and to show how I work through problems, not
 
 | Date | Topic | Tags |
 | :--- | :--- | :--- |
+| [19-12-2026](entries/12-2026/19-12-2026.md) | AWS Cloud Essentials: Cloud Basics and Core Services | `aws` `cloud` `cloud-computing` `skillbuilder` `essentials` |
 | [18-12-2026](entries/12-2026/18-12-2026.md) | Robot Programming: ROS2 Robot Description with URDF, TF and reading rqt_graph | `ros2` `robot-programming` `rqt_graph` `urdf` `modular-design` `rviz` |
 | [17-12-2026](entries/12-2026/17-12-2026.md) | Robot Programming: ROS2 Navigation2 | `ros2` `nav2` `robot-programming` `turtlebot3` `rviz` `gazebo` `linux` `distrobox` |
 | [16-12-2026](entries/12-2026/16-12-2026.md) | PostgreSQL Basics: Syntax | `sql` `postgresql` `pgexercises` |
@@ -47,14 +48,14 @@ I keep it public to stay consistent and to show how I work through problems, not
 | [12-12-2026](entries/12-2026/12-12-2026.md) | Robot Programming: ROS2 | `ros2` `robot-programming` `distrobox` `python` `bash` |
 | [11-12-2026](entries/12-2026/11-12-2026.md) | Network+ 1.1: the OSI model | `networking` `osi-model` `network-plus` |
 | [10-12-2026](entries/12-2026/10-12-2026.md) | CS50 SQL Lecture 6: Part 2 | `sql` `mysql` `postgresql` `docker` `cs50` |
-| [09-12-2026](entries/12-2026/09-12-2026.md) | CS50 SQL Lecture 6: Scaling, up to 'Stored Procedures' + local MySQL setup in docker | `cs50` `sql` `mysql` `databases` `docker` `linux` |
 
 <details>
 <summary><b>All entries by month</b></summary>
 
 
-**12-2026** (18 entries)
+**12-2026** (19 entries)
 
+- [19-12-2026](entries/12-2026/19-12-2026.md) AWS Cloud Essentials: Cloud Basics and Core Services
 - [18-12-2026](entries/12-2026/18-12-2026.md) Robot Programming: ROS2 Robot Description with URDF, TF and reading rqt_graph
 - [17-12-2026](entries/12-2026/17-12-2026.md) Robot Programming: ROS2 Navigation2
 - [16-12-2026](entries/12-2026/16-12-2026.md) PostgreSQL Basics: Syntax
