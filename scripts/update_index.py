@@ -13,12 +13,16 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from card import build_card  # noqa: E402
+from roadmap import build_roadmap  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 ENTRIES = ROOT / "entries"
 README = ROOT / "README.md"
 START = "<!-- INDEX:START -->"
 END = "<!-- INDEX:END -->"
+ROADMAP = ROOT / "roadmap.md"
+ROADMAP_START = "<!-- ROADMAP:START -->"
+ROADMAP_END = "<!-- ROADMAP:END -->"
 FILE_NAME = re.compile(r"^(\d{2})-(\d{2})-(\d{4})\.md$")
 DATE_FORMAT = "%d-%m-%Y"
 CARD_PATH = "assets/card.svg"
@@ -136,7 +140,14 @@ def main():
         old.unlink()
     (ASSETS / f"card-{version}.svg").write_text(svg, encoding="utf-8")
     block = build_block(entries, today, version)
-    README.write_text(f"{before}{START}\n{block}\n{END}{after}", encoding="utf-8")
+    text = f"{before}{START}\n{block}\n{END}{after}"
+    # The roadmap is optional: it is rebuilt only when roadmap.md and both markers exist
+    if ROADMAP.exists() and ROADMAP_START in text and ROADMAP_END in text:
+        head, rest = text.split(ROADMAP_START, 1)
+        _, tail = rest.split(ROADMAP_END, 1)
+        roadmap = build_roadmap(ROADMAP.read_text(encoding="utf-8"))
+        text = f"{head}{ROADMAP_START}\n{roadmap}\n{ROADMAP_END}{tail}"
+    README.write_text(text, encoding="utf-8")
     print("README.md i assets/card.svg odświeżone.")
 
 

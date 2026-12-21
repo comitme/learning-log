@@ -29,24 +29,26 @@ I keep it public to stay consistent and to show how I work through problems, not
 | **Machine learning** | scikit-learn, TensorFlow, Keras | regression, classification, neural networks |
 | **Robotics** | ROS 2, PyBullet | part of my AI and robotics studies |
 
-## Currently learning
-
-![CS50 SQL](https://img.shields.io/badge/CS50%20SQL-final%20project-A51C30)
-![MySQL and PostgreSQL](https://img.shields.io/badge/MySQL%20%26%20PostgreSQL-in%20Docker-2496ED?logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-cloud%20basics-232F3E?logo=amazonwebservices&logoColor=white)
-
 ## Roadmap
 
-**Now**
-- Finish the CS50 SQL final project and get the certificate
-- Practice SQL in MySQL and PostgreSQL
+<!-- ROADMAP:START -->
+```mermaid
+block-beta
+    columns 3
+    h1["✅ Done"] h2["🔄 Now"] h3["⏳ Next"]
+    d1["AWS Cloud Essentials"] n1["CS50 SQL final project"] x1["ETL project"]
+    d2["CS50 SQL lectures"] n2["MySQL & PostgreSQL"] x2["AWS certification"]
+    space space x3["Airflow basics"]
 
-**Next**
-- Build a small ETL project: load raw data, clean it in Python and store it in PostgreSQL
-- Prepare for an AWS certification
-
-**Later**
-- Learn the basics of a workflow tool such as Airflow
+    classDef head fill:#161b22,stroke:#30363d,color:#e6edf3
+    classDef done fill:#238636,stroke:#2ea043,color:#ffffff
+    classDef now fill:#9e6a03,stroke:#d29922,color:#ffffff
+    classDef next fill:#30363d,stroke:#8b949e,color:#e6edf3
+    class h1,h2,h3 head
+    class d1,d2 done
+    class n1,n2 now
+    class x1,x2,x3 next
+```
 
 <details>
 <summary><b>Done (2)</b></summary>
@@ -55,6 +57,11 @@ I keep it public to stay consistent and to show how I work through problems, not
 | :--- | :--- |
 | 19-12-2026 | Getting Started with AWS Cloud Essentials (AWS Skill Builder) |
 | 16-12-2026 | Completed all lectures of CS50's Introduction to Databases with SQL (Harvard) |
+
+</details>
+<!-- ROADMAP:END -->
+
+</details>
 
 </details>
 

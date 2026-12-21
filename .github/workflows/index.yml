@@ -3,7 +3,7 @@ name: Refresh entry index
 on:
   push:
     branches: [main]
-    paths: ["entries/**", "scripts/**"]
+    paths: ["entries/**", "scripts/**", "roadmap.md"]
   schedule:
     - cron: "17 3 * * *"
   workflow_dispatch:
