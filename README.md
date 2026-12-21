@@ -69,7 +69,7 @@ block-beta
 
 <!-- INDEX:START -->
 <p align="center">
-  <img src="assets/card-e3794ab9.svg" width="100%" alt="Learning log progress: entries, streak and activity">
+  <img src="assets/card-912e0001.svg" width="100%" alt="Learning log progress: entries, streak and activity">
 </p>
 
 **Most used tags:** `sql`&nbsp;13 `cs50`&nbsp;12 `databases`&nbsp;11 `sqlite`&nbsp;10 `python`&nbsp;8 `ros2`&nbsp;6 `robot-programming`&nbsp;6 `numpy`&nbsp;5
@@ -78,6 +78,7 @@ block-beta
 
 | Date | Topic | Tags |
 | :--- | :--- | :--- |
+| [21-12-2026](entries/12-2026/21-12-2026.md) | AWS Technical Essentials: cloud computing and deployement models | `aws` `cloud` `cloud-computing` |
 | [20-12-2026](entries/12-2026/20-12-2026.md) | Linux Desktop: Reviewing AUR updates and creating my first pacman hook | `linux` `arch` `aur` `pacman` `d-bus` `hyprland` `qml` |
 | [19-12-2026](entries/12-2026/19-12-2026.md) | AWS Cloud Essentials: Cloud Basics and Core Services | `aws` `cloud` `cloud-computing` `skillbuilder` `essentials` |
 | [18-12-2026](entries/12-2026/18-12-2026.md) | Robot Programming: ROS2 Robot Description with URDF, TF and reading rqt_graph | `ros2` `robot-programming` `rqt_graph` `urdf` `modular-design` `rviz` |
@@ -87,14 +88,14 @@ block-beta
 | [14-12-2026](entries/12-2026/14-12-2026.md) | Robot Programming: ROS2 Gazebo and RViz | `robot-programming` `ros2` `turtlebot3` `gazebo` `rviz` `simulation` `sensors` |
 | [13-12-2026](entries/12-2026/13-12-2026.md) | Robot Programming: ROS2 Debugging | `ros2` `topics` `services` `debugging` `parameters` `rqt-graph` `rqt-plot` `turtlesim` `distrobox` `bash` `robot-programming` |
 | [12-12-2026](entries/12-2026/12-12-2026.md) | Robot Programming: ROS2 | `ros2` `robot-programming` `distrobox` `python` `bash` |
-| [11-12-2026](entries/12-2026/11-12-2026.md) | Network+ 1.1: the OSI model | `networking` `osi-model` `network-plus` |
 
 <details>
 <summary><b>All entries by month</b></summary>
 
 
-**12-2026** (20 entries)
+**12-2026** (21 entries)
 
+- [21-12-2026](entries/12-2026/21-12-2026.md) AWS Technical Essentials: cloud computing and deployement models
 - [20-12-2026](entries/12-2026/20-12-2026.md) Linux Desktop: Reviewing AUR updates and creating my first pacman hook
 - [19-12-2026](entries/12-2026/19-12-2026.md) AWS Cloud Essentials: Cloud Basics and Core Services
 - [18-12-2026](entries/12-2026/18-12-2026.md) Robot Programming: ROS2 Robot Description with URDF, TF and reading rqt_graph
