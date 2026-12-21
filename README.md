@@ -21,9 +21,42 @@ I keep it public to stay consistent and to show how I work through problems, not
 
 ## Focus areas
 
-- **Python** for data work: pandas, NumPy, Matplotlib
-- **SQL**: querying, joins, aggregations
-- **Machine learning** fundamentals, alongside my AI and robotics studies
+| Area | Tools | What I practice |
+| :--- | :--- | :--- |
+| **SQL and databases** | SQLite, MySQL, PostgreSQL | querying, joins, schema design, indexes, transactions |
+| **Python for data** | pandas, NumPy, Matplotlib, Jupyter | cleaning, transforming and visualizing data |
+| **Cloud and tooling** | AWS, Docker, Git, Linux | cloud basics, running databases in containers, version control |
+| **Machine learning** | scikit-learn, TensorFlow, Keras | regression, classification, neural networks |
+| **Robotics** | ROS 2, PyBullet | part of my AI and robotics studies |
+
+## Currently learning
+
+![CS50 SQL](https://img.shields.io/badge/CS50%20SQL-final%20project-A51C30)
+![MySQL and PostgreSQL](https://img.shields.io/badge/MySQL%20%26%20PostgreSQL-in%20Docker-2496ED?logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-cloud%20basics-232F3E?logo=amazonwebservices&logoColor=white)
+
+## Roadmap
+
+**Now**
+- Finish the CS50 SQL final project and get the certificate
+- Practice SQL in MySQL and PostgreSQL
+
+**Next**
+- Build a small ETL project: load raw data, clean it in Python and store it in PostgreSQL
+- Prepare for an AWS certification
+
+**Later**
+- Learn the basics of a workflow tool such as Airflow
+
+<details>
+<summary><b>Done (2)</b></summary>
+
+| Date | Milestone |
+| :--- | :--- |
+| 19-12-2026 | Getting Started with AWS Cloud Essentials (AWS Skill Builder) |
+| 16-12-2026 | Completed all lectures of CS50's Introduction to Databases with SQL (Harvard) |
+
+</details>
 
 ## Progress
 
