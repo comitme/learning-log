@@ -69,15 +69,16 @@ block-beta
 
 <!-- INDEX:START -->
 <p align="center">
-  <img src="assets/card-f9d340a4.svg" width="100%" alt="Learning log progress: entries, streak and activity">
+  <img src="assets/card-1f127721.svg" width="100%" alt="Learning log progress: entries, streak and activity">
 </p>
 
-**Most used tags:** `sql`&nbsp;13 `cs50`&nbsp;12 `databases`&nbsp;11 `sqlite`&nbsp;10 `python`&nbsp;8 `ros2`&nbsp;6 `robot-programming`&nbsp;6 `numpy`&nbsp;5
+**Most used tags:** `sql`&nbsp;13 `cs50`&nbsp;12 `databases`&nbsp;11 `sqlite`&nbsp;10 `python`&nbsp;9 `numpy`&nbsp;6 `ros2`&nbsp;6 `robot-programming`&nbsp;6
 
 ### Latest entries
 
 | Date | Topic | Tags |
 | :--- | :--- | :--- |
+| [22-12-2026](entries/12-2026/22-12-2026.md) | Project 2: Does moving an object change the prediction? (Part 2, Dense network vs CNN) | `keras` `tensorflow` `python` `cnn` `pooling` `numpy` `fashion-mnist` |
 | [21-12-2026](entries/12-2026/21-12-2026.md) | AWS Technical Essentials: cloud computing and deployement models | `aws` `cloud` `cloud-computing` |
 | [20-12-2026](entries/12-2026/20-12-2026.md) | Linux Desktop: Reviewing AUR updates and creating my first pacman hook | `linux` `arch` `aur` `pacman` `d-bus` `hyprland` `qml` |
 | [19-12-2026](entries/12-2026/19-12-2026.md) | AWS Cloud Essentials: Cloud Basics and Core Services | `aws` `cloud` `cloud-computing` `skillbuilder` `essentials` |
@@ -87,14 +88,14 @@ block-beta
 | [15-12-2026](entries/12-2026/15-12-2026.md) | Robot Programming: ROS2 Robot Motion Control | `ros2` `turtlebot3` `gazebo` `python` `reactive-control` `robot-programming` `simulation` |
 | [14-12-2026](entries/12-2026/14-12-2026.md) | Robot Programming: ROS2 Gazebo and RViz | `robot-programming` `ros2` `turtlebot3` `gazebo` `rviz` `simulation` `sensors` |
 | [13-12-2026](entries/12-2026/13-12-2026.md) | Robot Programming: ROS2 Debugging | `ros2` `topics` `services` `debugging` `parameters` `rqt-graph` `rqt-plot` `turtlesim` `distrobox` `bash` `robot-programming` |
-| [12-12-2026](entries/12-2026/12-12-2026.md) | Robot Programming: ROS2 | `ros2` `robot-programming` `distrobox` `python` `bash` |
 
 <details>
 <summary><b>All entries by month</b></summary>
 
 
-**12-2026** (21 entries)
+**12-2026** (22 entries)
 
+- [22-12-2026](entries/12-2026/22-12-2026.md) Project 2: Does moving an object change the prediction? (Part 2, Dense network vs CNN)
 - [21-12-2026](entries/12-2026/21-12-2026.md) AWS Technical Essentials: cloud computing and deployement models
 - [20-12-2026](entries/12-2026/20-12-2026.md) Linux Desktop: Reviewing AUR updates and creating my first pacman hook
 - [19-12-2026](entries/12-2026/19-12-2026.md) AWS Cloud Essentials: Cloud Basics and Core Services
