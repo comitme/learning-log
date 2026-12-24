@@ -69,7 +69,7 @@ block-beta
 
 <!-- INDEX:START -->
 <p align="center">
-  <img src="assets/card-619dac8b.svg" width="100%" alt="Learning log progress: entries, streak and activity">
+  <img src="assets/card-ebad2299.svg" width="100%" alt="Learning log progress: entries, streak and activity">
 </p>
 
 **Most used tags:** `sql`&nbsp;13 `cs50`&nbsp;12 `databases`&nbsp;11 `sqlite`&nbsp;10 `python`&nbsp;9 `numpy`&nbsp;6 `ros2`&nbsp;6 `robot-programming`&nbsp;6
@@ -78,6 +78,7 @@ block-beta
 
 | Date | Topic | Tags |
 | :--- | :--- | :--- |
+| [24-12-2026](entries/12-2026/24-12-2026.md) | Planning an ETL project: bank API reliability | `data-engineering` `etl` `project-planning` `testing` |
 | [23-12-2026](entries/12-2026/23-12-2026.md) | AWS Technical Essentials: global infrastructure, access and shared responsibility | `aws` `cloud` `cloud-computing` `cloud-security` |
 | [22-12-2026](entries/12-2026/22-12-2026.md) | Project 2: Does moving an object change the prediction? (Part 2, Dense network vs CNN) | `keras` `tensorflow` `python` `cnn` `pooling` `numpy` `fashion-mnist` |
 | [21-12-2026](entries/12-2026/21-12-2026.md) | AWS Technical Essentials: cloud computing and deployement models | `aws` `cloud` `cloud-computing` |
@@ -87,14 +88,14 @@ block-beta
 | [17-12-2026](entries/12-2026/17-12-2026.md) | Robot Programming: ROS2 Navigation2 | `ros2` `nav2` `robot-programming` `turtlebot3` `rviz` `gazebo` `linux` `distrobox` |
 | [16-12-2026](entries/12-2026/16-12-2026.md) | PostgreSQL Basics: Syntax | `sql` `postgresql` `pgexercises` |
 | [15-12-2026](entries/12-2026/15-12-2026.md) | Robot Programming: ROS2 Robot Motion Control | `ros2` `turtlebot3` `gazebo` `python` `reactive-control` `robot-programming` `simulation` |
-| [14-12-2026](entries/12-2026/14-12-2026.md) | Robot Programming: ROS2 Gazebo and RViz | `robot-programming` `ros2` `turtlebot3` `gazebo` `rviz` `simulation` `sensors` |
 
 <details>
 <summary><b>All entries by month</b></summary>
 
 
-**12-2026** (23 entries)
+**12-2026** (24 entries)
 
+- [24-12-2026](entries/12-2026/24-12-2026.md) Planning an ETL project: bank API reliability
 - [23-12-2026](entries/12-2026/23-12-2026.md) AWS Technical Essentials: global infrastructure, access and shared responsibility
 - [22-12-2026](entries/12-2026/22-12-2026.md) Project 2: Does moving an object change the prediction? (Part 2, Dense network vs CNN)
 - [21-12-2026](entries/12-2026/21-12-2026.md) AWS Technical Essentials: cloud computing and deployement models
