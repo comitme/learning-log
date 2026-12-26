@@ -69,7 +69,7 @@ block-beta
 
 <!-- INDEX:START -->
 <p align="center">
-  <img src="assets/card-dae44570.svg" width="100%" alt="Learning log progress: entries, streak and activity">
+  <img src="assets/card-46b8a22c.svg" width="100%" alt="Learning log progress: entries, streak and activity">
 </p>
 
 **Most used tags:** `sql`&nbsp;13 `cs50`&nbsp;12 `databases`&nbsp;11 `sqlite`&nbsp;10 `python`&nbsp;9 `numpy`&nbsp;6 `ros2`&nbsp;6 `robot-programming`&nbsp;6
@@ -78,6 +78,7 @@ block-beta
 
 | Date | Topic | Tags |
 | :--- | :--- | :--- |
+| [26-12-2026](entries/12-2026/26-12-2026.md) | AWS Technical Essentials: IAM groups, policies and roles | `aws` `cloud` `cloud-security` `iam` |
 | [25-12-2026](entries/12-2026/25-12-2026.md) | AWS Technical Essentials: root user, MFA and IAM basics | `aws` `cloud` `cloud-security` `iam` |
 | [24-12-2026](entries/12-2026/24-12-2026.md) | Planning an ETL project: bank API reliability | `data-engineering` `etl` `project-planning` `testing` |
 | [23-12-2026](entries/12-2026/23-12-2026.md) | AWS Technical Essentials: global infrastructure, access and shared responsibility | `aws` `cloud` `cloud-computing` `cloud-security` |
@@ -87,14 +88,14 @@ block-beta
 | [19-12-2026](entries/12-2026/19-12-2026.md) | AWS Cloud Essentials: Cloud Basics and Core Services | `aws` `cloud` `cloud-computing` `skillbuilder` `essentials` |
 | [18-12-2026](entries/12-2026/18-12-2026.md) | Robot Programming: ROS2 Robot Description with URDF, TF and reading rqt_graph | `ros2` `robot-programming` `rqt_graph` `urdf` `modular-design` `rviz` |
 | [17-12-2026](entries/12-2026/17-12-2026.md) | Robot Programming: ROS2 Navigation2 | `ros2` `nav2` `robot-programming` `turtlebot3` `rviz` `gazebo` `linux` `distrobox` |
-| [16-12-2026](entries/12-2026/16-12-2026.md) | PostgreSQL Basics: Syntax | `sql` `postgresql` `pgexercises` |
 
 <details>
 <summary><b>All entries by month</b></summary>
 
 
-**12-2026** (25 entries)
+**12-2026** (26 entries)
 
+- [26-12-2026](entries/12-2026/26-12-2026.md) AWS Technical Essentials: IAM groups, policies and roles
 - [25-12-2026](entries/12-2026/25-12-2026.md) AWS Technical Essentials: root user, MFA and IAM basics
 - [24-12-2026](entries/12-2026/24-12-2026.md) Planning an ETL project: bank API reliability
 - [23-12-2026](entries/12-2026/23-12-2026.md) AWS Technical Essentials: global infrastructure, access and shared responsibility
