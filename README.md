@@ -69,15 +69,16 @@ block-beta
 
 <!-- INDEX:START -->
 <p align="center">
-  <img src="assets/card-e8e541e0.svg" width="100%" alt="Learning log progress: entries, streak and activity">
+  <img src="assets/card-b4c758d1.svg" width="100%" alt="Learning log progress: entries, streak and activity">
 </p>
 
-**Most used tags:** `sql`&nbsp;13 `cs50`&nbsp;12 `databases`&nbsp;11 `sqlite`&nbsp;10 `python`&nbsp;9 `numpy`&nbsp;6 `ros2`&nbsp;6 `robot-programming`&nbsp;6
+**Most used tags:** `sql`&nbsp;13 `cs50`&nbsp;12 `databases`&nbsp;11 `python`&nbsp;10 `sqlite`&nbsp;10 `numpy`&nbsp;6 `ros2`&nbsp;6 `robot-programming`&nbsp;6
 
 ### Latest entries
 
 | Date | Topic | Tags |
 | :--- | :--- | :--- |
+| [27-12-2026](entries/12-2026/27-12-2026.md) | AWS compute basics and pandas fundamentals | `aws` `cloud` `python` `pandas` |
 | [26-12-2026](entries/12-2026/26-12-2026.md) | AWS Technical Essentials: IAM groups, policies and roles | `aws` `cloud` `cloud-security` `iam` |
 | [25-12-2026](entries/12-2026/25-12-2026.md) | AWS Technical Essentials: root user, MFA and IAM basics | `aws` `cloud` `cloud-security` `iam` |
 | [24-12-2026](entries/12-2026/24-12-2026.md) | Planning an ETL project: bank API reliability | `data-engineering` `etl` `project-planning` `testing` |
@@ -87,14 +88,14 @@ block-beta
 | [20-12-2026](entries/12-2026/20-12-2026.md) | Linux Desktop: Reviewing AUR updates and creating my first pacman hook | `linux` `arch` `aur` `pacman` `d-bus` `hyprland` `qml` |
 | [19-12-2026](entries/12-2026/19-12-2026.md) | AWS Cloud Essentials: Cloud Basics and Core Services | `aws` `cloud` `cloud-computing` `skillbuilder` `essentials` |
 | [18-12-2026](entries/12-2026/18-12-2026.md) | Robot Programming: ROS2 Robot Description with URDF, TF and reading rqt_graph | `ros2` `robot-programming` `rqt_graph` `urdf` `modular-design` `rviz` |
-| [17-12-2026](entries/12-2026/17-12-2026.md) | Robot Programming: ROS2 Navigation2 | `ros2` `nav2` `robot-programming` `turtlebot3` `rviz` `gazebo` `linux` `distrobox` |
 
 <details>
 <summary><b>All entries by month</b></summary>
 
 
-**12-2026** (26 entries)
+**12-2026** (27 entries)
 
+- [27-12-2026](entries/12-2026/27-12-2026.md) AWS compute basics and pandas fundamentals
 - [26-12-2026](entries/12-2026/26-12-2026.md) AWS Technical Essentials: IAM groups, policies and roles
 - [25-12-2026](entries/12-2026/25-12-2026.md) AWS Technical Essentials: root user, MFA and IAM basics
 - [24-12-2026](entries/12-2026/24-12-2026.md) Planning an ETL project: bank API reliability
