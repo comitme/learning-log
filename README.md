@@ -69,7 +69,7 @@ block-beta
 
 <!-- INDEX:START -->
 <p align="center">
-  <img src="assets/card-79f88889.svg" width="100%" alt="Learning log progress: entries, streak and activity">
+  <img src="assets/card-8fd4dd53.svg" width="100%" alt="Learning log progress: entries, streak and activity">
 </p>
 
 **Most used tags:** `sql`&nbsp;13 `cs50`&nbsp;12 `databases`&nbsp;11 `python`&nbsp;10 `sqlite`&nbsp;10 `aws`&nbsp;7 `cloud`&nbsp;7 `numpy`&nbsp;6
