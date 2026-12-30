@@ -69,7 +69,7 @@ block-beta
 
 <!-- INDEX:START -->
 <p align="center">
-  <img src="assets/card-f618f45d.svg" width="100%" alt="Learning log progress: entries, streak and activity">
+  <img src="assets/card-8f4d0411.svg" width="100%" alt="Learning log progress: entries, streak and activity">
 </p>
 
 **Most used tags:** `sql`&nbsp;13 `cs50`&nbsp;12 `databases`&nbsp;11 `python`&nbsp;10 `sqlite`&nbsp;10 `aws`&nbsp;8 `cloud`&nbsp;8 `numpy`&nbsp;6
@@ -78,6 +78,7 @@ block-beta
 
 | Date | Topic | Tags |
 | :--- | :--- | :--- |
+| [30-12-2026](entries/12-2026/30-12-2026.md) | untitled |  |
 | [29-12-2026](entries/12-2026/29-12-2026.md) | AWS Technical Essentials: container orchestration, serverless and Fargate | `aws` `cloud` `containers` `serverless` |
 | [28-12-2026](entries/12-2026/28-12-2026.md) | AWS Technical Essentials: EC2 instances, lifecycle and pricing | `aws` `cloud` `ec2` `containers` |
 | [27-12-2026](entries/12-2026/27-12-2026.md) | AWS compute basics and pandas fundamentals | `aws` `cloud` `python` `pandas` |
@@ -87,14 +88,14 @@ block-beta
 | [23-12-2026](entries/12-2026/23-12-2026.md) | AWS Technical Essentials: global infrastructure, access and shared responsibility | `aws` `cloud` `cloud-computing` `cloud-security` |
 | [22-12-2026](entries/12-2026/22-12-2026.md) | Project 2: Does moving an object change the prediction? (Part 2, Dense network vs CNN) | `keras` `tensorflow` `python` `cnn` `pooling` `numpy` `fashion-mnist` |
 | [21-12-2026](entries/12-2026/21-12-2026.md) | AWS Technical Essentials: cloud computing and deployement models | `aws` `cloud` `cloud-computing` |
-| [20-12-2026](entries/12-2026/20-12-2026.md) | Linux Desktop: Reviewing AUR updates and creating my first pacman hook | `linux` `arch` `aur` `pacman` `d-bus` `hyprland` `qml` |
 
 <details>
 <summary><b>All entries by month</b></summary>
 
 
-**12-2026** (29 entries)
+**12-2026** (30 entries)
 
+- [30-12-2026](entries/12-2026/30-12-2026.md) untitled
 - [29-12-2026](entries/12-2026/29-12-2026.md) AWS Technical Essentials: container orchestration, serverless and Fargate
 - [28-12-2026](entries/12-2026/28-12-2026.md) AWS Technical Essentials: EC2 instances, lifecycle and pricing
 - [27-12-2026](entries/12-2026/27-12-2026.md) AWS compute basics and pandas fundamentals
