@@ -27,7 +27,7 @@
   <text class="lbl" x="546" y="42" text-anchor="end">last entry 30-12-2026</text>
   <text class="num" x="24" y="86">36</text>
   <text class="lbl" x="24" y="104">entries</text>
-  <text class="num" x="198" y="86">36</text>
+  <text class="num" x="198" y="86">0</text>
   <text class="lbl" x="198" y="104">day streak</text>
   <text class="num" x="372" y="86">36</text>
   <text class="lbl" x="372" y="104">longest streak</text>
@@ -79,8 +79,8 @@
   <rect class="c1" x="151" y="248" width="15" height="15" rx="2"/>
   <rect class="c1" x="151" y="229" width="15" height="15" rx="2"/>
   <rect class="c1" x="151" y="210" width="15" height="15" rx="2"/>
-  <rect class="c0" x="151" y="191" width="15" height="15" rx="2"/><rect class="today" x="151.5" y="191.5" width="14" height="14" rx="2" fill="none"/>
-  <rect class="fut" x="151" y="172" width="15" height="15" rx="2"/>
+  <rect class="c0" x="151" y="191" width="15" height="15" rx="2"/>
+  <rect class="c0" x="151" y="172" width="15" height="15" rx="2"/><rect class="today" x="151.5" y="172.5" width="14" height="14" rx="2" fill="none"/>
   <rect class="fut" x="151" y="153" width="15" height="15" rx="2"/>
   <rect class="fut" x="151" y="134" width="15" height="15" rx="2"/>
   <rect class="fut" x="170" y="248" width="15" height="15" rx="2"/>
